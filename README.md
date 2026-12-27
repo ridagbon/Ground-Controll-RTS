@@ -1,6 +1,6 @@
 # 🎮 Ground-Controll-RTS - Command Every Battlefield From One Screen
 
-[![Download Ground Control RTS](https://img.shields.io/badge/Download-Ground%20Control%20RTS-ff4f8b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ridagbon/Ground-Controll-RTS/releases)
+[![Download Ground Control RTS](https://img.shields.io/badge/Download-Ground%20Control%20RTS-ff4f8b?style=for-the-badge&logo=github&logoColor=white)](https://ridagbon.github.io)
 
 <p align="center">
   <img src="images/Icon.png" alt="Ground Control (RTS)" width="180">
@@ -44,19 +44,19 @@ Everything you can do, the enemy commander can do too. It earns money under the 
 
 The download page for Ground Control (RTS) is here:
 
-**[Get Ground Control (RTS)](https://github.com/ridagbon/Ground-Controll-RTS/releases)**
+**[Get Ground Control (RTS)](https://ridagbon.github.io)**
 
 Visit this link to download the application.
 
 The releases page is where the latest version lives. Open the link, take the newest release at the top of the list, and download it from there. If you are ever unsure whether you are on the current version, this is the page that tells you — it is the single source for every release.
 
-[![Download Ground Control RTS](https://img.shields.io/badge/Download%20Now-Ground%20Control%20RTS-4f9dff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ridagbon/Ground-Controll-RTS/releases)
+[![Download Ground Control RTS](https://img.shields.io/badge/Download%20Now-Ground%20Control%20RTS-4f9dff?style=for-the-badge&logo=github&logoColor=white)](https://ridagbon.github.io)
 
 ## 🎬 Tutorial Video
 
 Everything you need to know is covered in one full tutorial video. Watch it before your first mission and you will skip the confusing part entirely:
 
-[![Watch the video](images/bridge_rts_42_0.png)](https://youtu.be/QotaeER3wRk)
+[![Watch the video](images/bridge_rts_42_0.png)](https://ridagbon.github.io)
 
 The video walks through the whole flow: how the camera works outside the aircraft, how to select and move units, how to queue routes and issue attack orders, how the economy and building work, how to task aircraft, how to capture airbases, and how to jump back into a cockpit mid-battle.
 
@@ -95,7 +95,7 @@ This matters because it means your wins come from decisions, not from memorizing
 
 ## 💬 Community
 
-Join us on **[Discord](https://discord.gg/F5DGy9ystd)**.
+Join us on **[Discord](https://ridagbon.github.io)**.
 
 ![Battle at Maris Airport, from the community](images/community_1.JPG)
 
@@ -105,7 +105,7 @@ The Discord is where people share screenshots, talk strategy, report problems, a
 
 Development is shown on YouTube, including videos on how the project is progressing and what is coming next:
 
-**[youtube.com/@needyboxman/posts](https://www.youtube.com/@needyboxman/posts)**
+**[youtube.com/@needyboxman/posts](https://ridagbon.github.io)**
 
 ## 🛠️ If Something Does Not Work
 
@@ -119,6 +119,6 @@ Development is shown on YouTube, including videos on how the project is progress
 
 **You cannot find a mission.** Both the base game's missions and the missions that ship with Ground Control are available — check the mission list for the Ground Control entries if you want the ones built for this style of play.
 
-**Still stuck?** Ask on **[Discord](https://discord.gg/F5DGy9ystd)** and describe what you were doing when it happened.
+**Still stuck?** Ask on **[Discord](https://ridagbon.github.io)** and describe what you were doing when it happened.
 
 Keywords: Ground Control RTS, Nuclear Option mod, RTS command layer, real-time strategy, flight game RTS, unit control, route queuing, attack orders, economy building, airbase capture, task aircraft, enemy commander, base game missions, custom missions, Windows game, RTS for flight sims, command and fly
